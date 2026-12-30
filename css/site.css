@@ -203,10 +203,11 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .about-hero h1 { font-size: clamp(38px, 7.2vw, 104px); font-weight: 750; line-height: 1.16; letter-spacing: -.04em; }
 .about-hero h1 span { display: block; }
 .home-hero h1 span + span, .about-hero h1 span + span { color: var(--lime); }
-.about-intro { display: grid; grid-template-columns: 7fr 5fr; gap: 28px 64px; margin-top: clamp(32px, 4vw, 56px); align-items: start; }
+.about-photo { width: 100%; height: auto; border-radius: var(--radius); }
+.about-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 64px; margin-top: clamp(32px, 4vw, 56px); align-items: start; }
 .about-lead { font-size: clamp(20px, 2vw, 27px); font-weight: 500; line-height: 1.5; letter-spacing: -.025em; }
 .about-intro-detail { margin-top: 18px; max-width: 34em; color: var(--pale); }
-.profile { font-size: 16px; }
+.profile { margin-top: 32px; font-size: 16px; }
 .profile > div { display: grid; grid-template-columns: 4.6em 1fr; gap: 16px; padding-block: 12px; border-top: 1px solid #3a574c; }
 .profile dt { color: var(--pale); }
 .profile dd { overflow-wrap: anywhere; }
@@ -252,6 +253,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   .nav-links { gap: 22px; }
   .hero-line { flex-direction: column; align-items: start; }
   .lead-head, .feature-body, .approach, .case-heading, .case-section, .about-intro, .about-block { grid-template-columns: minmax(0, 1fr); }
+  .about-photo { order: -1; }
   .pair { grid-template-columns: 1fr 1fr; row-gap: 14px; }
   .half { gap: 12px; }
   .half i { min-width: 12px; }
