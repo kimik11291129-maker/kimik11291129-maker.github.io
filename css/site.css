@@ -116,13 +116,15 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .feature dl > div { padding-block: 13px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 7.4em 1fr; gap: 16px; font-size: 16px; line-height: 1.6; }
 .feature dt { color: var(--soft); }
 
-/* 금액이 다르면 멈추는 그림 */
-.stop-figure { align-self: center; display: grid; gap: 10px; width: 100%; font-size: clamp(16px, 1.55vw, 20px); }
-.feature-visual .stop-figure { max-width: 520px; margin-inline: auto; padding-bottom: clamp(18px, 2.4vw, 34px); }
-.stop-figure > span { display: flex; justify-content: space-between; gap: 16px; padding: 18px 22px; border-radius: var(--radius); background: #fff; }
-.stop-figure b { font-weight: 700; font-variant-numeric: tabular-nums; }
-.stop-figure .held { background: var(--forest); color: var(--lime); font-weight: 600; }
-.stop-figure small { margin-top: 6px; font-size: 15px; }
+/* 센터장의 '오늘 할 일' 그림 */
+.todo-figure { align-self: center; width: 100%; max-width: 600px; margin-inline: auto; padding-bottom: clamp(18px, 2.4vw, 34px); font-size: 17px; line-height: 1.5; }
+.todo-figure > p { margin-bottom: 12px; font-size: 20px; font-weight: 700; letter-spacing: -.03em; }
+.todo-figure ul { border-radius: var(--radius); background: #fff; }
+.todo-figure li { display: grid; grid-template-columns: 2.6em 1fr auto; align-items: baseline; gap: 14px; padding: 15px 20px; }
+.todo-figure li + li { border-top: 1px solid var(--line); }
+.todo-figure li small { font-size: 15px; color: var(--soft); }
+.todo-figure b { font-weight: 700; color: #2d6b50; }
+.todo-note { display: block; margin-top: 12px; font-size: 15px; }
 
 /* 일하는 방식 */
 .approach { display: grid; grid-template-columns: 5fr 7fr; gap: 40px 64px; padding-top: var(--gap); }
@@ -176,7 +178,7 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
 .case-section:has(> .case-figure) .section-head > div { grid-row: auto; }
 .section-head + .case-figure { margin-top: 40px; }
 .case-figure { padding: clamp(18px, 4vw, 56px) clamp(18px, 4vw, 56px) 22px; border-radius: var(--radius); background: var(--tint); }
-.case-figure .stop-figure { max-width: 760px; margin-inline: auto; padding-bottom: 28px; }
+.case-figure .todo-figure { max-width: 760px; padding-bottom: 28px; font-size: clamp(17px, 1.4vw, 19px); }
 .image-button { display: block; width: 100%; overflow: hidden; border-radius: var(--radius); }
 .image-button > img { width: 100%; }
 /* 긴 그래프는 첫 그래프까지만 보이고, 누르면 전체가 열린다 */
@@ -273,7 +275,11 @@ button { font: inherit; color: inherit; cursor: pointer; border: 0; background: 
   .feature dl > div { grid-template-columns: 1fr; gap: 0; }
   .case-story-grid article, .links a { grid-template-columns: minmax(0, 1fr); }
   .support .status, .support h3, .support p, .support .text-link { grid-column: 1; grid-row: auto; }
-  .stop-figure > span { padding: 14px 16px; }
+  .todo-figure { font-size: 15px; }
+  .todo-figure > p { margin-bottom: 8px; font-size: 17px; }
+  .todo-figure li { gap: 8px; padding: 9px 12px; }
+  .todo-figure li small, .todo-note { font-size: 14px; }
+  .todo-note { margin-top: 8px; }
   .home-hero h1 { font-size: 12.4vw; }
   .about-hero h1 { font-size: 10vw; }
 }
